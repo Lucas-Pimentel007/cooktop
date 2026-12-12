@@ -1,0 +1,6 @@
+{
+  "name": "52 Diagnósticos Visuais de Cooktop de Indução",
+  "description": "Conheça as 52 fichas visuais de diagnóstico de cooktops de indução. Consulte sintomas, códigos de erro, testes rápidos, causas prováveis e critérios de reparo. Material digital para técnicos de linha branca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
