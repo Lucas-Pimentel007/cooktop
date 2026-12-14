@@ -27,6 +27,8 @@ export function TestimonialsSection() {
                   <div className="h-14 w-14 shrink-0 overflow-hidden rounded-full border-2 border-[#B5ED3D] bg-[#E5EBF2]">
                     <SmartImage
                       src={item.image}
+                      width={168}
+                      height={168}
                       alt={`Foto de ${item.namePlaceholder}`}
                       className="h-full w-full object-cover object-top"
                       fallbackClassName="h-full w-full rounded-full"
@@ -34,6 +36,7 @@ export function TestimonialsSection() {
                   </div>
                   <div>
                     <div
+                      role="img"
                       className="flex items-center gap-0.5 text-amber-400"
                       aria-label="Avaliação de 5 estrelas"
                     >
@@ -45,7 +48,7 @@ export function TestimonialsSection() {
                         />
                       ))}
                     </div>
-                    <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-[#667085]">
+                    <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-[#596274]">
                       {item.topic}
                     </p>
                   </div>
@@ -60,7 +63,7 @@ export function TestimonialsSection() {
                 <p className="text-sm font-bold text-[#10243D]">
                   {item.namePlaceholder}
                 </p>
-                <p className="text-xs font-medium text-[#667085] mt-0.5">
+                <p className="text-xs font-medium text-[#596274] mt-0.5">
                   {item.locationPlaceholder}
                 </p>
               </div>

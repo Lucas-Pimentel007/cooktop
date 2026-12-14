@@ -2,48 +2,48 @@ export const META_PIXEL_ID = "";
 
 export const CONFIG = {
   imagens: {
-    mockupHero: "https://i.ibb.co/HDRtg22Y/FILE.webp",
+    mockupHero: "/images/mockup-hero.webp",
 
     // Imagem composta com os avatares em faixa compacta
-    avatar1: "https://i.ibb.co/qY0QBXq0/FILE.webp",
+    avatar1: "/images/avatar1.webp",
     avatar2: "",
     avatar3: "",
     avatar4: "",
 
-    ficha1: "https://i.ibb.co/bgg3xVjD/FILE-7.webp",
-    ficha2: "https://i.ibb.co/rGGfzKQ3/FILE-9.webp",
-    ficha3: "https://i.ibb.co/hxb0Zxgm/FILE-8.webp",
-    ficha4: "https://i.ibb.co/0y06sWm1/FILE-10.webp",
-    ficha5: "https://i.ibb.co/pjMWQvLT/FILE-12.webp",
-    ficha6: "https://i.ibb.co/h1RG0YmY/FILE-11.webp",
+    ficha1: "/images/ficha-1.webp",
+    ficha2: "/images/ficha-2.webp",
+    ficha3: "/images/ficha-3.webp",
+    ficha4: "/images/ficha-4.webp",
+    ficha5: "/images/ficha-5.webp",
+    ficha6: "/images/ficha-6.webp",
     ficha7: "",
     ficha8: "",
     ficha9: "",
     ficha10: "",
 
-    tecnicoComMaterial: "https://i.ibb.co/QvnYbCxN/FILE-13.webp",
-    mockupSemBonus: "https://i.ibb.co/xKLZHnsD/FILE-1.webp",
+    tecnicoComMaterial: "/images/tecnico-material.webp",
+    mockupSemBonus: "/images/mockup-sem-bonus.webp",
 
-    bonus1: "https://i.ibb.co/nqwVY9Hc/FILE-6.webp",
-    bonus2: "https://i.ibb.co/35Ywb3qk/FILE-2.webp",
-    bonus3: "https://i.ibb.co/r1pgm19/FILE-3.webp",
-    bonus4: "https://i.ibb.co/yF0QML8k/FILE-4.webp",
-    bonus5: "https://i.ibb.co/zWGNYSFY/FILE-5.webp",
+    bonus1: "/images/bonus-1.webp",
+    bonus2: "/images/bonus-2.webp",
+    bonus3: "/images/bonus-3.webp",
+    bonus4: "/images/bonus-4.webp",
+    bonus5: "/images/bonus-5.webp",
 
-    depoimento1: "/src/assets/images/depoimento_tecnico_1_1797043641447.jpg",
-    depoimento2: "/src/assets/images/depoimento_tecnico_2_1797043641903.jpg",
-    depoimento3: "/src/assets/images/depoimento_tecnico_3_1797043641276.jpg",
+    depoimento1: "/images/depoimento-1.webp",
+    depoimento2: "/images/depoimento-2.webp",
+    depoimento3: "/images/depoimento-3.webp",
 
-    mockupPlanoBasico: "https://i.ibb.co/xKLZHnsD/FILE-1.webp",
-    mockupPlanoCompleto: "https://i.ibb.co/HDRtg22Y/FILE.webp",
-    bannerPlanoCompleto: "https://i.ibb.co/twGfyK5j/AINDA-DA-TEMPO-DE.webp",
-    seloGarantia: "https://i.ibb.co/3mHqcydK/selo-garantia.webp",
+    mockupPlanoBasico: "/images/mockup-sem-bonus.webp",
+    mockupPlanoCompleto: "/images/mockup-hero.webp",
+    bannerPlanoCompleto: "/images/banner-plano-completo.webp",
+    seloGarantia: "/images/selo-garantia.webp",
 
-    passo1: "https://i.ibb.co/Ld0rs60B/FILE.webp",
-    passo2: "https://i.ibb.co/z3Ff7hD/CART-O-VERMELHO-COM-ESTRELA.webp",
-    passo3: "https://i.ibb.co/Q7wj3Wbn/PASTA-DOWLOAD.webp",
+    passo1: "/images/passo-1.webp",
+    passo2: "/images/passo-2.webp",
+    passo3: "/images/passo-3.webp",
 
-    mockupPopup: "https://i.ibb.co/HDRtg22Y/FILE.webp",
+    mockupPopup: "/images/mockup-hero.webp",
   },
 
   checkout: {

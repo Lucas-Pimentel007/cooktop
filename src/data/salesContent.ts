@@ -68,6 +68,7 @@ export interface BonusItem {
   imageKey: string;
   title: string;
   paragraphs: string[];
+  value: string;
 }
 
 export const SECTION_08_BONUSES: BonusItem[] = [
@@ -79,6 +80,7 @@ export const SECTION_08_BONUSES: BonusItem[] = [
     paragraphs: [
       'Consulta rápida com códigos de erro de cooktops Electrolux, Brastemp e Philco organizados por fabricante para evitar confusões no diagnóstico.',
     ],
+    value: 'R$14,90',
   },
   {
     number: 2,
@@ -88,6 +90,7 @@ export const SECTION_08_BONUSES: BonusItem[] = [
     paragraphs: [
       'Organize custos de visita, peças, mão de obra e margem de lucro para precificar seus serviços com clareza, com exemplos práticos.',
     ],
+    value: 'R$16,90',
   },
   {
     number: 3,
@@ -97,6 +100,7 @@ export const SECTION_08_BONUSES: BonusItem[] = [
     paragraphs: [
       'Mensagens prontas para enviar orçamentos, cobrar visita técnica, explicar quando o reparo não compensa e informar condições de garantia.',
     ],
+    value: 'R$12,90',
   },
   {
     number: 4,
@@ -106,6 +110,7 @@ export const SECTION_08_BONUSES: BonusItem[] = [
     paragraphs: [
       'Confira ventilação do nicho, circuito elétrico, aterramento, fiação e vedação antes de atribuir a falha à placa do aparelho.',
     ],
+    value: 'R$13,90',
   },
   {
     number: 5,
@@ -115,6 +120,7 @@ export const SECTION_08_BONUSES: BonusItem[] = [
     paragraphs: [
       'Avalie custo do reparo, estado geral do cooktop e disponibilidade de peças para orientar o cliente com segurança e transparência.',
     ],
+    value: 'R$17,90',
   },
 ];
 

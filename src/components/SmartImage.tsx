@@ -3,24 +3,30 @@ import { ImageIcon } from 'lucide-react';
 
 interface SmartImageProps {
   src?: string;
+  srcSet?: string;
+  sizes?: string;
   alt: string;
   className?: string;
   fallbackClassName?: string;
   placeholderLabel?: string;
   fallbackText?: string;
   priority?: boolean;
+  isLcp?: boolean;
   width?: number;
   height?: number;
 }
 
 export function SmartImage({
   src,
+  srcSet,
+  sizes,
   alt,
   className = '',
   fallbackClassName = '',
   placeholderLabel,
   fallbackText,
   priority = false,
+  isLcp = false,
   width,
   height,
 }: SmartImageProps) {
@@ -31,7 +37,7 @@ export function SmartImage({
     if (fallbackText) {
       return (
         <div
-          className={`flex items-center justify-center bg-[#E6282B] text-white font-extrabold text-center px-4 py-3 text-sm sm:text-base uppercase tracking-wide ${fallbackClassName}`}
+          className={`flex items-center justify-center bg-[#D91E21] text-white font-extrabold text-center px-4 py-3 text-sm sm:text-base uppercase tracking-wide ${fallbackClassName}`}
         >
           {fallbackText}
         </div>
@@ -52,15 +58,19 @@ export function SmartImage({
     );
   }
 
+  const isEager = isLcp || priority;
+
   return (
     <img
       src={trimmedSrc}
+      srcSet={srcSet}
+      sizes={sizes}
       alt={alt}
       width={width}
       height={height}
-      loading={priority ? 'eager' : 'lazy'}
-      fetchPriority={priority ? 'high' : 'auto'}
-      decoding="async"
+      loading={isEager ? 'eager' : 'lazy'}
+      fetchPriority={isLcp ? 'high' : 'auto'}
+      decoding={isLcp ? 'sync' : 'async'}
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}
       className={className}

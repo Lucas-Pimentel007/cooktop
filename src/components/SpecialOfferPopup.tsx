@@ -60,7 +60,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
         </button>
 
         <div className="text-center pr-6 pl-6">
-          <span className="inline-block rounded-md bg-[#E6282B] px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-white">
+          <span className="inline-block rounded-md bg-[#D91E21] px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-white">
             OFERTA ESPECIAL
           </span>
 
@@ -71,7 +71,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
             ESPERE! QUE TAL LEVAR O MATERIAL COMPLETO POR MENOS?
           </h3>
 
-          <p className="mt-2 text-xs sm:text-sm font-medium text-[#667085]">
+          <p className="mt-2 text-xs sm:text-sm font-medium text-[#596274]">
             Por apenas R$ 12,00 a mais, você leva as 52 fichas de diagnóstico e todos os 5 bônus exclusivos!
           </p>
         </div>
@@ -79,6 +79,10 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
         <div className="my-4 flex justify-center">
           <SmartImage
             src={CONFIG.imagens.mockupPopup}
+            srcSet="/images/mockup-hero-480.webp 420w, /images/mockup-hero.webp 665w"
+            sizes="(max-width: 640px) 176px, 220px"
+            width={665}
+            height={665}
             alt="Mockup completo dos 52 Diagnósticos Visuais de Cooktop de Indução com os 5 bônus"
             placeholderLabel="Mockup Completo (Popup)"
             className="h-36 sm:h-44 w-auto object-contain"
@@ -90,7 +94,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
           {POPUP_BENEFITS.map((benefit) => (
             <li key={benefit} className="flex items-start gap-2">
               <Check
-                className="mt-0.5 h-4 w-4 shrink-0 text-[#32C54A] stroke-[3]"
+                className="mt-0.5 h-4 w-4 shrink-0 text-[#1B8733] stroke-[3]"
                 aria-hidden="true"
               />
               <span className="font-medium">{benefit}</span>
@@ -99,19 +103,19 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
         </ul>
 
         <div className="mt-4 rounded-xl bg-[#F7F7F7] px-4 py-3 text-center">
-          <p className="text-xs sm:text-sm font-medium text-[#667085] line-through">
+          <p className="text-xs sm:text-sm font-medium text-[#596274] line-through">
             De R$ 27,90
           </p>
           <p className="mt-0.5 text-xs font-bold uppercase tracking-wide text-[#10243D]">
             Por apenas
           </p>
-          <p className="text-3xl sm:text-4xl font-black text-[#32C54A] tabular-nums leading-none mt-1">
+          <p className="text-3xl sm:text-4xl font-black text-[#1B8733] tabular-nums leading-none mt-1">
             R$ 17,90
           </p>
           <p className="mt-2 text-xs font-extrabold uppercase tracking-wide text-[#1A3654]">
             ECONOMIZE R$ 10,00 NO PLANO COMPLETO
           </p>
-          <p className="mt-0.5 text-[11px] sm:text-xs text-[#667085]">
+          <p className="mt-0.5 text-[11px] sm:text-xs text-[#596274]">
             Pagamento único, sem mensalidades.
           </p>
         </div>
@@ -123,7 +127,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
               onClick={() =>
                 trackInitiateCheckout(17.9, 'Plano Completo Oferta Especial')
               }
-              className="flex w-full items-center justify-center rounded-xl bg-[#32C54A] px-4 py-3.5 text-sm sm:text-base font-bold uppercase tracking-wide text-white shadow-[0_6px_18px_rgba(50,197,74,0.35)] transition-all duration-150 hover:bg-[#2bb441] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B5ED3D] cursor-pointer min-h-[48px] no-underline"
+              className="flex w-full items-center justify-center rounded-xl bg-[#1B8733] px-4 py-3.5 text-sm sm:text-base font-bold uppercase tracking-wide text-white shadow-[0_6px_18px_rgba(27,135,51,0.35)] transition-all duration-150 hover:bg-[#16722B] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B5ED3D] cursor-pointer min-h-[48px] no-underline"
             >
               SIM! QUERO O COMPLETO POR R$ 17,90
             </a>
@@ -131,14 +135,14 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
             <button
               type="button"
               disabled
-              className="w-full rounded-xl bg-[#32C54A]/60 px-4 py-3.5 text-sm sm:text-base font-bold uppercase tracking-wide text-white cursor-not-allowed min-h-[48px]"
+              className="w-full rounded-xl bg-[#1B8733]/60 px-4 py-3.5 text-sm sm:text-base font-bold uppercase tracking-wide text-white cursor-not-allowed min-h-[48px]"
             >
               SIM! QUERO O COMPLETO POR R$ 17,90
             </button>
           )}
 
           {!hasOfertaLink && (
-            <p className="text-[11px] text-[#E6282B]">
+            <p className="text-[11px] text-[#D91E21]">
               Link de checkout da oferta especial precisa ser inserido em CONFIG.checkout.ofertaEspecial.
             </p>
           )}
@@ -147,7 +151,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
             <a
               href={basicoHref}
               onClick={() => trackInitiateCheckout(5.9, 'Plano Básico')}
-              className="block w-full py-1.5 text-xs sm:text-[13px] font-semibold text-[#667085] underline underline-offset-2 transition-colors hover:text-[#10243D] cursor-pointer"
+              className="block w-full py-1.5 text-xs sm:text-[13px] font-semibold text-[#596274] underline underline-offset-2 transition-colors hover:text-[#10243D] cursor-pointer"
             >
               Não, obrigado. Prefiro continuar com o Plano Básico de R$ 5,90.
             </a>
@@ -155,14 +159,14 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
             <button
               type="button"
               disabled
-              className="block w-full py-1.5 text-xs sm:text-[13px] font-semibold text-[#667085]/60 underline underline-offset-2 cursor-not-allowed"
+              className="block w-full py-1.5 text-xs sm:text-[13px] font-semibold text-[#596274]/60 underline underline-offset-2 cursor-not-allowed"
             >
               Não, obrigado. Prefiro continuar com o Plano Básico de R$ 5,90.
             </button>
           )}
 
           {!hasBasicoLink && (
-            <p className="text-[11px] text-[#E6282B]">
+            <p className="text-[11px] text-[#D91E21]">
               Link de checkout do Plano Básico precisa ser inserido em CONFIG.checkout.basico.
             </p>
           )}

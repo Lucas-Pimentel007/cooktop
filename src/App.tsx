@@ -44,7 +44,7 @@ export default function App() {
   return (
     <div className="min-h-screen w-full overflow-x-hidden bg-[#1A3654] text-white">
       {/* SEÇÃO 01 — FAIXA SUPERIOR */}
-      <div className="w-full bg-[#E6282B] px-4 py-2.5 text-center">
+      <div className="w-full bg-[#D91E21] px-4 py-2.5 text-center">
         <p className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-white">
           ⚡ PARE DE TROCAR PEÇAS NO CHUTE!
         </p>
@@ -65,10 +65,14 @@ export default function App() {
           <div className="mx-auto mt-7 mb-7 flex justify-center">
             <SmartImage
               src={CONFIG.imagens.mockupHero}
+              srcSet="/images/mockup-hero-480.webp 420w, /images/mockup-hero.webp 665w"
+              sizes="(max-width: 640px) 92vw, 665px"
+              width={665}
+              height={665}
               alt="Mockup completo dos 52 Diagnósticos Visuais de Cooktop de Indução e 5 bônus"
               placeholderLabel="Mockup Principal do Produto"
-              priority={true}
-              className="mx-auto max-h-[380px] sm:max-h-[460px] w-full max-w-[680px] object-contain"
+              isLcp={true}
+              className="mx-auto max-h-[380px] sm:max-h-[460px] w-full max-w-[665px] aspect-square object-contain"
               fallbackClassName="h-64 sm:h-80 w-full max-w-[540px]"
             />
           </div>
@@ -88,12 +92,12 @@ export default function App() {
 
           {/* Selos pequenos */}
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#32C54A]/15 border border-[#32C54A]/60 px-4 py-1.5 text-xs sm:text-sm font-bold text-[#B5ED3D]">
-              <Check className="h-3.5 w-3.5 text-[#32C54A] stroke-[3]" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1B8733]/25 border border-[#B5ED3D]/50 px-4 py-1.5 text-xs sm:text-sm font-bold text-[#B5ED3D]">
+              <Check className="h-3.5 w-3.5 text-[#B5ED3D] stroke-[3]" aria-hidden="true" />
               Acesso imediato
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#32C54A]/15 border border-[#32C54A]/60 px-4 py-1.5 text-xs sm:text-sm font-bold text-[#B5ED3D]">
-              <Check className="h-3.5 w-3.5 text-[#32C54A] stroke-[3]" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1B8733]/25 border border-[#B5ED3D]/50 px-4 py-1.5 text-xs sm:text-sm font-bold text-[#B5ED3D]">
+              <Check className="h-3.5 w-3.5 text-[#B5ED3D] stroke-[3]" aria-hidden="true" />
               100% digital
             </span>
           </div>
@@ -125,6 +129,8 @@ export default function App() {
                     >
                       <SmartImage
                         src={src}
+                        width={64}
+                        height={64}
                         alt="Representação ilustrativa de técnicos de linha branca"
                         className="h-full w-full object-cover"
                       />
@@ -134,6 +140,8 @@ export default function App() {
               ) : (
                 <SmartImage
                   src={CONFIG.imagens.avatar1}
+                  width={280}
+                  height={94}
                   alt="Representação ilustrativa de técnicos de linha branca"
                   placeholderLabel="Avatares"
                   className="h-7 sm:h-8 w-auto max-w-[140px] object-contain"
@@ -152,6 +160,7 @@ export default function App() {
         </div>
       </header>
 
+      <main>
       {/* SEÇÃO 03 — DEMONSTRAÇÃO VISUAL DOS ENTREGÁVEIS */}
       <section className="bg-[#10243D] py-14 sm:py-16 md:py-20">
         <div className="mx-auto max-w-5xl px-4 text-center mb-8 sm:mb-10">
@@ -175,10 +184,14 @@ export default function App() {
               <div className="w-full max-w-[400px] overflow-hidden rounded-2xl shadow-[0_14px_34px_rgba(0,0,0,0.28)]">
                 <SmartImage
                   src={CONFIG.imagens.tecnicoComMaterial}
+                  srcSet="/images/tecnico-material-400.webp 400w, /images/tecnico-material.webp 720w"
+                  sizes="(max-width: 640px) 92vw, 400px"
+                  width={720}
+                  height={900}
                   alt="Técnico de linha branca segurando o material impresso em bancada de assistência técnica"
                   placeholderLabel="Foto do Técnico com o Material"
-                  className="w-full h-auto aspect-[3/4] object-cover"
-                  fallbackClassName="w-full aspect-[3/4]"
+                  className="w-full h-auto aspect-[4/5] object-cover"
+                  fallbackClassName="w-full aspect-[4/5]"
                 />
               </div>
             </div>
@@ -206,7 +219,7 @@ export default function App() {
             PARE DE PERDER TEMPO TENTANDO ADIVINHAR O DEFEITO DO COOKTOP
           </h2>
 
-          <div className="mt-6 space-y-4 text-sm sm:text-base md:text-[17px] leading-relaxed text-[#667085]">
+          <div className="mt-6 space-y-4 text-sm sm:text-base md:text-[17px] leading-relaxed text-[#596274]">
             <p className="text-[#10243D] font-bold">
               Já perdeu tempo procurando soluções para um cooktop de indução que não liga, não reconhece a panela ou apresenta códigos de erro?
             </p>
@@ -263,7 +276,7 @@ export default function App() {
 
           <div className="rounded-2xl bg-white p-6 sm:p-8 md:p-10 text-[#10243D] shadow-[0_14px_38px_rgba(0,0,0,0.26)]">
             <div className="text-center">
-              <span className="inline-block rounded-md bg-[#E6282B] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-white">
+              <span className="inline-block rounded-md bg-[#D91E21] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-white">
                 ACESSO IMEDIATO
               </span>
 
@@ -274,9 +287,13 @@ export default function App() {
               <div className="my-6 flex justify-center">
                 <SmartImage
                   src={CONFIG.imagens.mockupSemBonus}
+                  srcSet="/images/mockup-sem-bonus-380.webp 340w, /images/mockup-sem-bonus.webp 540w"
+                  sizes="(max-width: 640px) 260px, 320px"
+                  width={540}
+                  height={540}
                   alt="Mockup do material principal 52 Diagnósticos Visuais de Cooktop de Indução"
                   placeholderLabel="Mockup do Produto Principal"
-                  className="max-h-60 sm:max-h-72 w-auto object-contain"
+                  className="h-60 sm:h-72 w-auto object-contain"
                   fallbackClassName="h-52 w-64"
                 />
               </div>
@@ -290,7 +307,7 @@ export default function App() {
               {SECTION_07_CONTENT_LIST.map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-[#32C54A] stroke-[3]"
+                    className="mt-0.5 h-4 w-4 shrink-0 text-[#1B8733] stroke-[3]"
                     aria-hidden="true"
                   />
                   <span className="text-[#10243D] font-medium leading-snug">
@@ -342,7 +359,7 @@ export default function App() {
                   }`}
                 >
                   <div>
-                    <p className="text-sm sm:text-base font-black uppercase tracking-wider text-[#E6282B]">
+                    <p className="text-sm sm:text-base font-black uppercase tracking-wider text-[#D91E21]">
                       BÔNUS #{bonus.number}
                     </p>
 
@@ -350,6 +367,10 @@ export default function App() {
                       <div className="w-full max-w-[290px] sm:max-w-[320px] aspect-square overflow-hidden rounded-2xl shadow-sm">
                         <SmartImage
                           src={bonus.image}
+                          srcSet={`/images/bonus-${bonus.number}-360.webp 360w, /images/bonus-${bonus.number}.webp 640w`}
+                          sizes="(max-width: 640px) 290px, 320px"
+                          width={640}
+                          height={640}
                           alt={`Capa do Bônus ${bonus.number}: ${bonus.title}`}
                           placeholderLabel={`Bônus #${bonus.number}`}
                           className="h-full w-full object-cover rounded-2xl"
@@ -362,7 +383,7 @@ export default function App() {
                       {bonus.title}
                     </h3>
 
-                    <div className="mt-2.5 space-y-2 text-sm sm:text-[15px] leading-relaxed text-[#667085]">
+                    <div className="mt-2.5 space-y-2 text-sm sm:text-[15px] leading-relaxed text-[#596274]">
                       {bonus.paragraphs.map((p, pIdx) => (
                         <p key={pIdx}>{p}</p>
                       ))}
@@ -371,9 +392,9 @@ export default function App() {
 
                   <div className="mt-6 pt-4 border-t border-slate-100">
                     <p className="text-sm sm:text-base font-extrabold text-[#10243D]">
-                      Valor: R$17,90 - <span className="text-[#32C54A]">GRÁTIS</span>
+                      Valor: {bonus.value} - <span className="text-[#1B8733]">GRÁTIS</span>
                     </p>
-                    <p className="mt-1 text-xs font-medium text-[#667085]">
+                    <p className="mt-1 text-xs font-medium text-[#596274]">
                       Bônus incluso apenas no plano completo
                     </p>
                   </div>
@@ -413,6 +434,10 @@ export default function App() {
                 <div className="my-5 flex justify-center">
                   <SmartImage
                     src={CONFIG.imagens.mockupPlanoBasico}
+                    srcSet="/images/mockup-sem-bonus-380.webp 340w, /images/mockup-sem-bonus.webp 540w"
+                    sizes="(max-width: 640px) 192px, 224px"
+                    width={540}
+                    height={540}
                     alt="Mockup do Plano Básico — 52 Diagnósticos Visuais de Cooktop de Indução"
                     placeholderLabel="Mockup Plano Básico"
                     className="h-44 sm:h-48 w-auto object-contain"
@@ -430,12 +455,12 @@ export default function App() {
                   <li key={item.text} className="flex items-start gap-2.5">
                     {item.included ? (
                       <Check
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#32C54A] stroke-[3]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#1B8733] stroke-[3]"
                         aria-hidden="true"
                       />
                     ) : (
                       <X
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#E6282B] stroke-[3]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#D91E21] stroke-[3]"
                         aria-hidden="true"
                       />
                     )}
@@ -443,7 +468,7 @@ export default function App() {
                       className={
                         item.included
                           ? 'text-[#10243D] font-medium'
-                          : 'text-[#667085] font-medium'
+                          : 'text-[#596274] font-medium'
                       }
                     >
                       {item.text}
@@ -453,23 +478,23 @@ export default function App() {
               </ul>
 
               <div className="mt-7 pt-6 border-t border-slate-200 text-center">
-                <p className="text-xs sm:text-sm font-bold uppercase tracking-wide text-[#667085]">
+                <p className="text-xs sm:text-sm font-bold uppercase tracking-wide text-[#596274]">
                   Pagamento único
                 </p>
-                <p className="mt-2 text-base sm:text-lg font-semibold text-[#667085] line-through tabular-nums">
+                <p className="mt-2 text-base sm:text-lg font-semibold text-[#596274] line-through tabular-nums">
                   R$ 15,90
                 </p>
-                <p className="mt-0.5 text-4xl sm:text-5xl font-black text-[#32C54A] tabular-nums leading-none">
+                <p className="mt-0.5 text-4xl sm:text-5xl font-black text-[#1B8733] tabular-nums leading-none">
                   R$ 5,90
                 </p>
-                <p className="mt-2 text-xs sm:text-sm font-medium text-[#667085]">
+                <p className="mt-2 text-xs sm:text-sm font-medium text-[#596274]">
                   Sem mensalidades.
                 </p>
 
                 <button
                   type="button"
                   onClick={() => setIsPopupOpen(true)}
-                  className="mt-6 w-full rounded-xl bg-[#32C54A] px-5 py-4 text-sm sm:text-base font-bold uppercase tracking-wide text-white shadow-[0_8px_22px_rgba(50,197,74,0.35)] transition-all duration-150 hover:bg-[#2bb441] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B5ED3D] cursor-pointer min-h-[52px]"
+                  className="mt-6 w-full rounded-xl bg-[#1B8733] px-5 py-4 text-sm sm:text-base font-bold uppercase tracking-wide text-white shadow-[0_8px_22px_rgba(27,135,51,0.35)] transition-all duration-150 hover:bg-[#16722B] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B5ED3D] cursor-pointer min-h-[52px]"
                 >
                   QUERO O PLANO BÁSICO
                 </button>
@@ -482,6 +507,10 @@ export default function App() {
               <div className="w-full bg-[#1A3654]">
                 <SmartImage
                   src={CONFIG.imagens.bannerPlanoCompleto}
+                  srcSet="/images/banner-plano-completo-400.webp 400w, /images/banner-plano-completo.webp 600w"
+                  sizes="(max-width: 640px) 92vw, 480px"
+                  width={600}
+                  height={180}
                   alt="Leve o material completo e receba todos os 5 bônus"
                   fallbackText="LEVE O MATERIAL COMPLETO E RECEBA TODOS OS 5 BÔNUS!"
                   className="w-full h-auto object-cover"
@@ -490,7 +519,7 @@ export default function App() {
 
               <div className="p-6 sm:p-8">
                 <div className="text-center">
-                  <span className="inline-flex items-center gap-1 rounded-full bg-[#E6282B] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wide text-white">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[#D91E21] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wide text-white">
                     <Star className="h-3.5 w-3.5 fill-white text-white" aria-hidden="true" />
                     Melhor opção
                   </span>
@@ -499,7 +528,7 @@ export default function App() {
                     Plano Completo
                   </h3>
 
-                  <p className="mt-1 inline-flex items-center justify-center gap-1.5 text-sm sm:text-base font-bold text-[#32C54A]">
+                  <p className="mt-1 inline-flex items-center justify-center gap-1.5 text-sm sm:text-base font-bold text-[#1B8733]">
                     <Check className="h-4 w-4 stroke-[3]" aria-hidden="true" />
                     Todos os bônus inclusos
                   </p>
@@ -507,6 +536,10 @@ export default function App() {
                   <div className="my-5 flex justify-center">
                     <SmartImage
                       src={CONFIG.imagens.mockupPlanoCompleto}
+                      srcSet="/images/mockup-hero-480.webp 420w, /images/mockup-hero.webp 665w"
+                      sizes="(max-width: 640px) 192px, 224px"
+                      width={665}
+                      height={665}
                       alt="Mockup do Plano Completo com as 52 fichas e os 5 bônus exclusivos"
                       placeholderLabel="Mockup Plano Completo"
                       className="h-48 sm:h-56 w-auto object-contain"
@@ -519,7 +552,7 @@ export default function App() {
                   {COMPLETE_PLAN_FEATURES.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <Check
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#32C54A] stroke-[3]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#1B8733] stroke-[3]"
                         aria-hidden="true"
                       />
                       <span className="text-[#10243D] font-semibold leading-snug">
@@ -534,13 +567,13 @@ export default function App() {
                     Clique no botão abaixo e tenha o material completo em mãos ↓
                   </p>
 
-                  <p className="mt-3 text-base sm:text-lg font-semibold text-[#667085] line-through tabular-nums">
+                  <p className="mt-3 text-base sm:text-lg font-semibold text-[#596274] line-through tabular-nums">
                     R$ 59,90
                   </p>
-                  <p className="mt-0.5 text-4xl sm:text-5xl font-black text-[#32C54A] tabular-nums leading-none">
+                  <p className="mt-0.5 text-4xl sm:text-5xl font-black text-[#1B8733] tabular-nums leading-none">
                     R$ 27,90
                   </p>
-                  <p className="mt-2 text-xs sm:text-sm font-semibold text-[#667085]">
+                  <p className="mt-2 text-xs sm:text-sm font-semibold text-[#596274]">
                     ou 3x de R$10,08 no cartão
                   </p>
 
@@ -550,7 +583,7 @@ export default function App() {
                       onClick={() =>
                         trackInitiateCheckout(27.9, 'Plano Completo')
                       }
-                      className="mt-6 flex w-full items-center justify-center rounded-xl bg-[#32C54A] px-5 py-4 text-sm sm:text-base font-bold uppercase tracking-wide text-white shadow-[0_8px_24px_rgba(50,197,74,0.4)] transition-all duration-150 hover:bg-[#2bb441] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B5ED3D] cursor-pointer min-h-[54px] no-underline"
+                      className="mt-6 flex w-full items-center justify-center rounded-xl bg-[#1B8733] px-5 py-4 text-sm sm:text-base font-bold uppercase tracking-wide text-white shadow-[0_8px_24px_rgba(27,135,51,0.4)] transition-all duration-150 hover:bg-[#16722B] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B5ED3D] cursor-pointer min-h-[54px] no-underline"
                     >
                       QUERO APROVEITAR
                     </a>
@@ -558,20 +591,20 @@ export default function App() {
                     <button
                       type="button"
                       disabled
-                      className="mt-6 w-full rounded-xl bg-[#32C54A]/60 px-5 py-4 text-sm sm:text-base font-bold uppercase tracking-wide text-white cursor-not-allowed min-h-[54px]"
+                      className="mt-6 w-full rounded-xl bg-[#1B8733]/60 px-5 py-4 text-sm sm:text-base font-bold uppercase tracking-wide text-white cursor-not-allowed min-h-[54px]"
                     >
                       QUERO APROVEITAR
                     </button>
                   )}
 
                   {!hasCompleteCheckout && (
-                    <p className="mt-2 text-xs text-[#E6282B]">
+                    <p className="mt-2 text-xs text-[#D91E21]">
                       Link de checkout precisa ser inserido em CONFIG.checkout.completo.
                     </p>
                   )}
 
-                  <p className="mt-3 inline-flex items-center justify-center gap-1.5 text-xs font-medium text-[#667085]">
-                    <ShieldCheck className="h-4 w-4 text-[#32C54A]" aria-hidden="true" />
+                  <p className="mt-3 inline-flex items-center justify-center gap-1.5 text-xs font-medium text-[#596274]">
+                    <ShieldCheck className="h-4 w-4 text-[#1B8733]" aria-hidden="true" />
                     Compra segura e garantia de {CONFIG.garantiaDias} dias, conforme as condições da oferta.
                   </p>
                 </div>
@@ -587,6 +620,8 @@ export default function App() {
           <div className="flex justify-center mb-5">
             <SmartImage
               src={CONFIG.imagens.seloGarantia}
+              width={200}
+              height={196}
               alt={`Selo de Garantia de ${CONFIG.garantiaDias} dias`}
               placeholderLabel={`Selo Garantia ${CONFIG.garantiaDias} Dias`}
               className="h-32 sm:h-40 w-auto object-contain"
@@ -637,9 +672,11 @@ export default function App() {
                 <div className="mb-4 flex h-24 sm:h-28 w-full items-center justify-center">
                   <SmartImage
                     src={item.image}
+                    width={256}
+                    height={256}
                     alt={`Ilustração do ${item.step}`}
                     placeholderLabel={item.step}
-                    className="max-h-24 sm:max-h-28 w-auto object-contain"
+                    className="h-24 sm:h-28 w-auto object-contain"
                     fallbackClassName="h-24 w-24"
                   />
                 </div>
@@ -652,7 +689,7 @@ export default function App() {
                   {item.description.map((line, lineIdx) => (
                     <p
                       key={lineIdx}
-                      className={lineIdx > 0 ? 'text-xs sm:text-sm text-[#667085] font-medium' : 'font-medium'}
+                      className={lineIdx > 0 ? 'text-xs sm:text-sm text-[#596274] font-medium' : 'font-medium'}
                     >
                       {line}
                     </p>
@@ -689,18 +726,21 @@ export default function App() {
               SIM, QUERO MEUS 52 DIAGNÓSTICOS AGORA! →
             </CtaButton>
           </div>
-
-          {/* Aviso técnico discreto e rodapé informativo */}
-          <footer className="mt-12 pt-6 border-t border-white/15 text-center space-y-2">
-            <p className="mx-auto max-w-2xl text-xs leading-relaxed text-[#CBD5E1]/80">
-              Aviso técnico: conteúdo digital de consulta voltado para profissionais qualificados. Não substitui o manual do fabricante, formação profissional ou procedimentos de segurança elétrica.
-            </p>
-            <p className="text-[11px] text-[#CBD5E1]/60">
-              © {new Date().getFullYear()} 52 Diagnósticos Visuais de Cooktop de Indução. Todos os direitos reservados.
-            </p>
-          </footer>
         </div>
       </section>
+      </main>
+
+      {/* Aviso técnico discreto e rodapé informativo */}
+      <footer className="bg-[#1A3654] pb-12 px-4">
+        <div className="mx-auto max-w-4xl pt-6 border-t border-white/15 text-center space-y-2">
+          <p className="mx-auto max-w-2xl text-xs leading-relaxed text-[#CBD5E1]/85">
+            Aviso técnico: conteúdo digital de consulta voltado para profissionais qualificados. Não substitui o manual do fabricante, formação profissional ou procedimentos de segurança elétrica.
+          </p>
+          <p className="text-[11px] text-[#CBD5E1]/75">
+            © {new Date().getFullYear()} 52 Diagnósticos Visuais de Cooktop de Indução. Todos os direitos reservados.
+          </p>
+        </div>
+      </footer>
 
       {/* POPUP DE OFERTA ESPECIAL — R$ 17,90 */}
       <SpecialOfferPopup

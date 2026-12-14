@@ -52,7 +52,7 @@ export function FaqSection() {
               }`}
             >
               <div className="overflow-hidden">
-                <div className="border-t border-slate-100 px-5 pb-5 pt-3 sm:px-6 sm:pb-6 space-y-2.5 text-sm sm:text-[15px] leading-relaxed text-[#667085]">
+                <div className="border-t border-slate-100 px-5 pb-5 pt-3 sm:px-6 sm:pb-6 space-y-2.5 text-sm sm:text-[15px] leading-relaxed text-[#596274]">
                   {item.paragraphs.map((paragraph, pIdx) => (
                     <p key={pIdx}>{paragraph}</p>
                   ))}

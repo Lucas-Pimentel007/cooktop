@@ -16,7 +16,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <!-- Substitua pelo link definitivo de compartilhamento se desejar (INSERIR_LINK_IMAGEM_COMPARTILHAMENTO) -->
-    <meta property="og:image" content="https://i.ibb.co/HDRtg22Y/FILE.webp" />
+    <meta property="og:image" content="/images/mockup-hero.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="52 Diagnósticos Visuais de Cooktop de Indução" />
     <meta
@@ -30,11 +30,20 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A3654'/%3E%3Cpath d='M36 10L18 35h13l-3 19 18-25H33l3-19z' fill='%23B5ED3D'/%3E%3C/svg%3E"
     />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/montserrat-latin.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/mockup-hero.webp"
+      imagesrcset="/images/mockup-hero-480.webp 420w, /images/mockup-hero.webp 665w"
+      imagesizes="(max-width: 640px) 92vw, 665px"
+      fetchpriority="high"
     />
     <script>
       window.pixelId = "lt_px_d636c3b3893b";
