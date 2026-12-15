@@ -72,7 +72,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
           </h3>
 
           <p className="mt-2 text-xs sm:text-sm font-medium text-[#596274]">
-            Por apenas R$ 12,00 a mais, você leva as 52 fichas de diagnóstico e todos os 5 bônus exclusivos!
+            Por apenas R$ 5,00 a mais, você leva as 52 fichas de diagnóstico e todos os 5 bônus exclusivos!
           </p>
         </div>
 
@@ -110,10 +110,10 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
             Por apenas
           </p>
           <p className="text-3xl sm:text-4xl font-black text-[#1B8733] tabular-nums leading-none mt-1">
-            R$ 17,90
+            R$ 22,90
           </p>
           <p className="mt-2 text-xs font-extrabold uppercase tracking-wide text-[#1A3654]">
-            ECONOMIZE R$ 10,00 NO PLANO COMPLETO
+            ECONOMIZE R$ 5,00 NO PLANO COMPLETO
           </p>
           <p className="mt-0.5 text-[11px] sm:text-xs text-[#596274]">
             Pagamento único, sem mensalidades.
@@ -129,7 +129,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
               }
               className="flex w-full items-center justify-center rounded-xl bg-[#1B8733] px-4 py-3.5 text-sm sm:text-base font-bold uppercase tracking-wide text-white shadow-[0_6px_18px_rgba(27,135,51,0.35)] transition-all duration-150 hover:bg-[#16722B] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B5ED3D] cursor-pointer min-h-[48px] no-underline"
             >
-              SIM! QUERO O COMPLETO POR R$ 17,90
+              SIM! QUERO O COMPLETO POR R$ 22,90
             </a>
           ) : (
             <button
@@ -137,7 +137,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
               disabled
               className="w-full rounded-xl bg-[#1B8733]/60 px-4 py-3.5 text-sm sm:text-base font-bold uppercase tracking-wide text-white cursor-not-allowed min-h-[48px]"
             >
-              SIM! QUERO O COMPLETO POR R$ 17,90
+              SIM! QUERO O COMPLETO POR R$ 22,90
             </button>
           )}
 
@@ -153,7 +153,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
               onClick={() => trackInitiateCheckout(5.9, 'Plano Básico')}
               className="block w-full py-1.5 text-xs sm:text-[13px] font-semibold text-[#596274] underline underline-offset-2 transition-colors hover:text-[#10243D] cursor-pointer"
             >
-              Não, obrigado. Prefiro continuar com o Plano Básico de R$ 5,90.
+              Não, obrigado. Prefiro continuar com o Plano Básico de R$ 17,90.
             </a>
           ) : (
             <button
@@ -161,7 +161,7 @@ export function SpecialOfferPopup({ isOpen, onClose }: SpecialOfferPopupProps) {
               disabled
               className="block w-full py-1.5 text-xs sm:text-[13px] font-semibold text-[#596274]/60 underline underline-offset-2 cursor-not-allowed"
             >
-              Não, obrigado. Prefiro continuar com o Plano Básico de R$ 5,90.
+              Não, obrigado. Prefiro continuar com o Plano Básico de R$ 17,90.
             </button>
           )}
 

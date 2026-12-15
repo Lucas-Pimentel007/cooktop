@@ -482,10 +482,10 @@ export default function App() {
                   Pagamento único
                 </p>
                 <p className="mt-2 text-base sm:text-lg font-semibold text-[#596274] line-through tabular-nums">
-                  R$ 15,90
+                  R$ 27,90
                 </p>
                 <p className="mt-0.5 text-4xl sm:text-5xl font-black text-[#1B8733] tabular-nums leading-none">
-                  R$ 5,90
+                  R$ 17,90
                 </p>
                 <p className="mt-2 text-xs sm:text-sm font-medium text-[#596274]">
                   Sem mensalidades.
@@ -742,7 +742,7 @@ export default function App() {
         </div>
       </footer>
 
-      {/* POPUP DE OFERTA ESPECIAL — R$ 17,90 */}
+      {/* POPUP DE OFERTA ESPECIAL — R$ 22,90 */}
       <SpecialOfferPopup
         isOpen={isPopupOpen}
         onClose={() => setIsPopupOpen(false)}
